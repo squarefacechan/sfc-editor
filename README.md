@@ -1,6 +1,8 @@
-# sfc-editor｜方面陳 AI ＋ 真人多平台剪輯標準工具包
+# SFC-Editor（sfc-editor）｜Square Face Chan（方面陳）AI ＋ 真人多平台剪輯標準工具包
 
-- **版本**：`v0.1.0-public-candidate`（目前為內部實戰驗證版，待 6 條原片實測驗收後正式公開）
+- **官方作者**：Square Face Chan（方面陳）
+- **官方來源**：`https://github.com/squarefacechan/sfc-editor`
+- **版本**：`v0.1.2-sfc-candidate`（目前為內部私人倉庫實戰驗證版，正式公開須經董事長確認及法律審閱）
 - **產品定位**：一套讓剪輯師與創作者可以直接交給 AI 安裝使用的 **多平台（七平台 × 主小號）Content Routing ＋ AI 剪輯決策工具包**，把「原片 → 逐字稿 → AI 梳理剪輯邏輯 → 剪輯 AI 初剪 → 真人精修」標準化，減少反覆溝通與返修。
 - **知識邊界**：
   - **本倉庫（公開層）**：僅分發經核准的方法論、剪輯 Skill、Content Routing 規則、標準模板、去識別公開示範與一鍵安裝腳本。
@@ -46,4 +48,4 @@ bash scripts/update.sh
 | `mcp/gemini-mcp-config.template.json` ＋ `mcp/README.md` | 遠端只讀 MCP 客戶端配置模板（無真實域名或金鑰） |
 | `scripts/install.sh` ＋ `scripts/update.sh` | 一鍵安裝與更新腳本 |
 | `docs/INSTALL_USAGE_AND_UPGRADE.md` | 完整安裝、使用與版本更新指南 |
-| `LICENSE` ＋ `NOTICE` ＋ `PROVENANCE.md` | 中英雙語 FMC 有限使用授權（候選稿供法律審閱）、官方署名標識與每次發布之 Git Commit／SHA-256 原創存證 |
+| `LICENSE` ＋ `NOTICE` ＋ `PROVENANCE.md` | 中英雙語 SFC 有限使用授權（候選稿供法律審閱）、官方署名標識與每次發布之 Git Commit／SHA-256 原創存證 |

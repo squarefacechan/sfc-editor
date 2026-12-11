@@ -11,7 +11,7 @@ description: 方面陳（Square Face Chan）一鍵式 AI＋真人多平台剪輯
 只要使用者提供「帶時間碼逐字稿 Markdown」並輸入 **`請用 SFC-Editor 處理`**（或同等要求），AI **不得要求使用者手動指定去查 Brain 還是 Global**，必須自主完整執行以下 5 步預設 Workflow：
 
 ### Step 1｜自動讀取 `SFC-Brain` 核准知識
-- **MCP 模式**：自動調用 `sfc_editor_get_brand_and_matrix`（方面陳 IP 定位、主小號分工、歷史爆款）與 `sfc_editor_get_guest_brief`（若逐字稿涉及嘉賓，如 Frank V1.1 2005 年入職騰訊／21 年）。
+- **MCP 模式**：自動調用 `sfc_editor_get_brand_and_matrix`（Square Face Chan｜方面陳 IP 定位、主小號分工、歷史爆款）與 `sfc_editor_get_guest_brief`（若逐字稿涉及嘉賓，由受限只讀 MCP 提供已核准脫敏簡報，不在公開／分發倉庫明文存放未公開嘉賓個資）。
 - **免 MCP 模式（Gemini 網頁版）**：直接讀取本倉庫 `skills/sfc-editing-skill-v0.1-candidate.md` 與 `rules/content-routing-rules-v1.md`。
 
 ### Step 2｜自動讀取 `SFC-Global` 海外平台策略（具自動回退）
