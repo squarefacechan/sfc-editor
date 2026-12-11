@@ -4,9 +4,9 @@
 - **官方作者 / Author**：Square Face Chan（方面陳）
 - **官方來源 / Official GitHub**：`https://github.com/squarefacechan/sfc-editor`
 - **版本 / Version**：`v0.1.1-sfc-candidate`
-- **Git Commit**：`979ebbd8a43e924752f23d2786043d178ef815bd`（Tag: `untagged`）
-- **存證時間（UTC）**：`2026-12-11T15:12:22Z`
-- **全倉總指紋（Master Manifest SHA-256）**：`063a38e7eb3e5fcf531c2a5d5f59423397b17550d6735d958be6b6c2835a36ba`
+- **Git Commit**：`98936bb839bac204851ff301abc170eacca66937`（Tag: `untagged`）
+- **存證時間（UTC）**：`2026-12-11T15:25:59Z`
+- **全倉總指紋（Master Manifest SHA-256）**：`658a82b63f114688a90cae2b175bbf3f1d37cbbac957ea45e1fb92f1c51c6ac4`
 
 ## 各檔 SHA-256 雜湊清單
 
@@ -22,7 +22,7 @@
 | `examples/interview-editing-demo-public.md` | 4318 | `74f7700eb229af9b3323a8def43f7751a993c68e9f80f92eed6c504127d355e0` |
 | `mcp/README.md` | 1299 | `928b9f3d2d18731eafb1dec2c91257ea7fd254e0f7bb2cd2af1b05384925aa29` |
 | `mcp/gemini-mcp-config.template.json` | 196 | `5aeec066492be2467253f5980d6d8f4d87f1c0e84ec1c71c53da2441bb10b2e4` |
-| `rules/content-routing-rules-v1.md` | 3436 | `fa3aa9526b959e477e86e625d800fea7d8b560c78fe716470939073c06f9ec75` |
+| `rules/content-routing-rules-v1.md` | 4079 | `139a5249bb02ca8500d8703afcb566bf67b8062bffc00d414fa33df604aa61ec` |
 | `scripts/generate-provenance.sh` | 2027 | `88b61035bf9996c5bfb3bf4073f470b39ef17c1981d5a85c659b79a5f62fd085` |
 | `scripts/install.sh` | 2604 | `6bad4e5e55d2e4fa0c0e05047733578e6766c040a41f7257fbca1b6728cff02c` |
 | `scripts/update.sh` | 616 | `cf9b969768f896f3029a720f41bd5fcf6a0c7b6ea5d308441daed55fbe6f3702` |
