@@ -4,8 +4,8 @@
 - **官方作者 / Author**：Square Face Chan（方面陳）
 - **官方來源 / Official GitHub**：`https://github.com/squarefacechan/sfc-editor`
 - **版本 / Version**：`v0.1.1-sfc-candidate`
-- **Git Commit**：`pre-git-staged-candidate`（Tag: `untagged`）
-- **存證時間（UTC）**：`2026-12-11T15:02:03Z`
+- **Git Commit**：`979ebbd8a43e924752f23d2786043d178ef815bd`（Tag: `untagged`）
+- **存證時間（UTC）**：`2026-12-11T15:12:22Z`
 - **全倉總指紋（Master Manifest SHA-256）**：`063a38e7eb3e5fcf531c2a5d5f59423397b17550d6735d958be6b6c2835a36ba`
 
 ## 各檔 SHA-256 雜湊清單
