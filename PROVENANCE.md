@@ -4,9 +4,9 @@
 - **官方作者 / Author**：Square Face Chan（方面陳）
 - **官方來源 / Official GitHub**：`https://github.com/squarefacechan/sfc-editor`
 - **版本 / Version**：`v0.1.1-sfc-candidate`
-- **Git Commit**：`98936bb839bac204851ff301abc170eacca66937`（Tag: `untagged`）
-- **存證時間（UTC）**：`2026-12-11T15:25:59Z`
-- **全倉總指紋（Master Manifest SHA-256）**：`658a82b63f114688a90cae2b175bbf3f1d37cbbac957ea45e1fb92f1c51c6ac4`
+- **Git Commit**：`80e09cb399ab7656aea3e36460b74c87876b6fa5`（Tag: `untagged`）
+- **存證時間（UTC）**：`2026-12-11T15:28:10Z`
+- **全倉總指紋（Master Manifest SHA-256）**：`4174b156f431b1a7e0e94f844485c9c6db0a7ff23b2420ed8b65c7f947cdb2a1`
 
 ## 各檔 SHA-256 雜湊清單
 
@@ -27,6 +27,6 @@
 | `scripts/install.sh` | 2604 | `6bad4e5e55d2e4fa0c0e05047733578e6766c040a41f7257fbca1b6728cff02c` |
 | `scripts/update.sh` | 616 | `cf9b969768f896f3029a720f41bd5fcf6a0c7b6ea5d308441daed55fbe6f3702` |
 | `skills/sfc-editing-skill-v0.1-candidate.md` | 3367 | `0b9c2336b8dfda7827beb6d4dab722aff209762fcc862c0ef3b6d9920cb17864` |
-| `skills/sfc-editor/SKILL.md` | 2568 | `d9ae0ef6dc4db5917b5b8116fa5c7a5e356acd993882e7321e5f80fd1125075d` |
+| `skills/sfc-editor/SKILL.md` | 3413 | `6cf2b81cd9a313acdf345507235b7545b6aacd266491635334af12e535dc5364` |
 | `templates/seven-platform-editing-decision-template-v1.md` | 4311 | `c1da5cc3e99f62f1005896e11065491783ed336d94f522677441c63198474f10` |
 
