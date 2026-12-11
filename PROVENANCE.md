@@ -3,21 +3,21 @@
 - **項目 / Package**：`sfc-editor`
 - **官方作者 / Author**：Square Face Chan（方面陳）
 - **官方來源 / Official GitHub**：`https://github.com/squarefacechan/sfc-editor`
-- **版本 / Version**：`v0.1.1-sfc-candidate`
-- **Git Commit**：`80e09cb399ab7656aea3e36460b74c87876b6fa5`（Tag: `untagged`）
-- **存證時間（UTC）**：`2026-12-11T15:28:10Z`
-- **全倉總指紋（Master Manifest SHA-256）**：`4174b156f431b1a7e0e94f844485c9c6db0a7ff23b2420ed8b65c7f947cdb2a1`
+- **版本 / Version**：`v0.1.2-sfc-candidate`
+- **Git Commit**：`8031c164bc1dba8c323cfb1a3a561a4e0188bc39`（Tag: `untagged`）
+- **存證時間（UTC）**：`2026-12-11T16:05:58Z`
+- **全倉總指紋（Master Manifest SHA-256）**：`bcafb06626ce73ba6a3a0e56beecef733318c1faeffa39104ad1e99bf2c39693`
 
 ## 各檔 SHA-256 雜湊清單
 
 | 檔案路徑 | 位元組數 | SHA-256 |
 |---|---:|---|
 | `.gitignore` | 250 | `0280ba87b38aef0cd20c765b9a02fedc37f9a935d74a4ad386003bd92dbc0243` |
-| `CHANGELOG.md` | 1165 | `c4edd8aa1d8fcfe92cb890f34766499ed0ab7658c5da0df61a2e1050db577aa9` |
+| `CHANGELOG.md` | 1693 | `067701625923d580509e0ea5cc7a0aa5a44cd051504ce3edb63e92152637768a` |
 | `LICENSE` | 7252 | `30d708504e5ed01cb0fe92fcbd6d873156649a0cde9d059bdbb8124a3d68a658` |
 | `NOTICE` | 1326 | `3de563bf2a7489119d1989aa06ce9517bbc80ccfc6fbc51f01ae1ca40a606412` |
-| `README.md` | 3445 | `07e94a03b103961c0c6d99c7e3ef890481b586658f1afc2a75f6f151335471bd` |
-| `VERSION` | 21 | `1d21ae187a8008b1102e32755267a6c62fc77051686498fcc86a58973a2f686c` |
+| `README.md` | 3618 | `ec6d1038e65106dce0105321713d34832401d28caa8a9b5bf0a318e4f10a268d` |
+| `VERSION` | 21 | `744b057a5a69c7191e3b2b53c17fa31d826bbd4a0e73c904a112b7b2cf04445f` |
 | `docs/INSTALL_USAGE_AND_UPGRADE.md` | 2598 | `1ba6d70131f9cdaa498c60ca1de2eb11c58d5d5a27b8ae832434e6a465a6f339` |
 | `examples/interview-editing-demo-public.md` | 4318 | `74f7700eb229af9b3323a8def43f7751a993c68e9f80f92eed6c504127d355e0` |
 | `mcp/README.md` | 1299 | `928b9f3d2d18731eafb1dec2c91257ea7fd254e0f7bb2cd2af1b05384925aa29` |
@@ -27,6 +27,6 @@
 | `scripts/install.sh` | 2604 | `6bad4e5e55d2e4fa0c0e05047733578e6766c040a41f7257fbca1b6728cff02c` |
 | `scripts/update.sh` | 616 | `cf9b969768f896f3029a720f41bd5fcf6a0c7b6ea5d308441daed55fbe6f3702` |
 | `skills/sfc-editing-skill-v0.1-candidate.md` | 3367 | `0b9c2336b8dfda7827beb6d4dab722aff209762fcc862c0ef3b6d9920cb17864` |
-| `skills/sfc-editor/SKILL.md` | 3413 | `6cf2b81cd9a313acdf345507235b7545b6aacd266491635334af12e535dc5364` |
+| `skills/sfc-editor/SKILL.md` | 3498 | `3828fca574b010c3c83ad740abe3770ed6209f2e6e1c9e3856551160dea9f9a8` |
 | `templates/seven-platform-editing-decision-template-v1.md` | 4311 | `c1da5cc3e99f62f1005896e11065491783ed336d94f522677441c63198474f10` |
 
