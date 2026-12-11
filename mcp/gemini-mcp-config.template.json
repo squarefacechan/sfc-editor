@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sfc_editor": {
+      "url": "https://<APPROVED_MCP_HTTPS_URL>/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_REVOCABLE_EDITOR_TOKEN>"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Local secrets & revocable tokens (NEVER commit)
+.env
+.env.*
+*.local.json
+tokens*.json
+mcp/gemini-mcp-config.json
+
+# Raw media & large working files
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.prproj
+*.fcpxml
+*.drp
+
+# OS & editor junk
+.DS_Store
+Thumbs.db

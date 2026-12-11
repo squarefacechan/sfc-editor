@@ -1,0 +1,72 @@
+# SFC Public Skills 有限使用授權協議（候選稿｜供法律審閱）
+# SFC Public Skills Limited Use License (Candidate Draft — Subject to Legal Review)
+
+> **⚠️ 狀態聲明 / Status Notice**：本文件為Square Face Chan（方面陳）公開項目之授權條款候選稿，供正式公開發布前提交法律專業人士審閱與定稿，不構成正式法律意見。
+> This document is a candidate license draft prepared for legal review prior to public release and does not constitute formal legal advice.
+
+Copyright (c) 2026 Square Face Chan（方面陳）. All Rights Reserved.  
+官方來源 / Official Source: `https://github.com/squarefacechan/sfc-editor`
+
+---
+
+## 中文版版權聲明與授權條款
+
+本授權協議適用於本官方倉庫中由Square Face Chan（方面陳）原創或依法整理發布的所有 Skills、方法論、工作流規則、Markdown 模板、示範文件及配套腳本（以下統稱「本項目內容」）。
+
+### 一、明確允許的使用範圍
+在完整保留官方作者署名（「Square Face Chan（方面陳）」）、本 `LICENSE` 及 `NOTICE` 來源標識的前提下，您可以免費獲得一項非獨佔、不可轉讓的有限使用許可：
+1. **免費下載與個人自用**：免費下載、安裝於個人設備及 AI 助手環境（如 Gemini、Claude、Codex、Antigravity 等），用於個人學習、研究與自身日常業務營運。
+2. **為客戶提供服務及合法獲利**：允許在您自身向客戶提供的剪輯、諮詢、內容製作或營運服務過程中，使用本項目內容作為工具與方法參考並依法收取服務報酬。
+3. **鼓勵分享官方連結**：歡迎並鼓勵透過文章、視頻、社群或工作交流分享本項目的**方面陳官方 GitHub 連結**，引導他人自官方渠道獲取最新版本。
+4. **本機私有微調**：允許僅在您個人或內部私有環境中修改本項目內容以適配自身工作流，但該私有修改版受下述禁止再分發條款約束。
+
+### 二、未經書面授權嚴格禁止之行為
+除法律另有強制規定外，未獲方面陳事前書面授權，任何個人或機構均不得：
+1. **刪除或竄改署名**：移除、隱藏或修改本項目內容中的「Square Face Chan（方面陳）」作者署名、版權聲明、`NOTICE` 或官方 GitHub 來源標識。
+2. **改名重新上架或再分發**：將本項目內容（無論原樣或改名、換殼、翻譯後）重新上傳或上架至任何第三方 Skill 市場、插件平台、鏡像倉庫、網盤合集或公開分發渠道。
+3. **轉售或打包成其他產品**：將本項目內容直接出售，或打包進付費課程、付費社群、商業軟件、SaaS 服務或第三方 AI 產品對外收費或作為引流贈品再分發。
+4. **公開發布修改或衍生版本**：將基於本項目內容修改、改寫或衍生之版本向公眾公開發布。
+5. **用於 AI 模型訓練**：將本項目內容作為任何公開或商業人工智能大模型、垂直模型或自動化語料庫之訓練、微調（Fine-tuning）或蒸餾數據。
+6. **冒用品牌名義**：以「方面陳官方」「方面陳認證／授權」或足以令人混淆之名義對外招生、招代理或承接商業服務。
+
+### 三、公開 Skills 與內部系統權限隔離聲明
+本授權僅涵蓋本公開 GitHub 倉庫內明確發布的內容，**不包含**亦不授予對方面陳內部系統（包括但不限於內部商業知識庫 `SFC-Brain`、受限只讀 MCP 服務端、未公開人物背景、私人資料、客戶資訊或財務資料）的任何存取權限。內部或團隊受限 MCP 存取須另行簽署／核發可撤銷之獨立授權。
+
+### 四、免責聲明
+本項目內容按「現狀（AS IS）」提供，不附帶任何明示或默示保證；本項目不構成任何投資、保險、法律、稅務或移民專業建議。因使用本項目內容而產生的任何直接或間接損失，作者不承擔責任。
+
+### 五、授權聯繫與原創存證
+- 商業轉載、企業打包或聯合授權聯繫：`[待填入方面陳官方聯繫郵箱或渠道]`
+- 每次正式發布均隨附 `PROVENANCE.md`（含版本號、Git Commit 與各檔 SHA-256 雜湊值）作為原創發布存證。
+
+---
+
+## English Version — Copyright Notice & Limited Use License
+
+This License governs all Skills, methodologies, workflow rules, Markdown templates, sample documents, and helper scripts published by Square Face Chan (方面陳) in this official repository (collectively, the "Materials").
+
+### 1. Permitted Uses
+Subject to retaining all original attribution ("Square Face Chan（方面陳）"), this `LICENSE`, and the `NOTICE` provenance notice intact, you are granted a free, non-exclusive, non-transferable limited license to:
+1. **Free Download, Personal & Internal Business Use**: Download, install, and use the Materials in your personal or internal business workflows and AI agents.
+2. **Client Services & Commercial Work**: Use the Skills and workflows internally to deliver editing, content, or operational services to your own clients and earn revenue from your services.
+3. **Sharing Official Links**: Freely share links pointing directly to the official Square Face Chan (方面陳) GitHub repository.
+4. **Private Local Customization**: Modify the Materials strictly for your own private local use, subject to the restrictions below.
+
+### 2. Prohibited Uses (Without Prior Written Permission)
+Without prior written authorization from Square Face Chan (方面陳), you may NOT:
+1. Remove, obscure, or alter author attribution, copyright notices, `NOTICE`, or official GitHub source identifiers;
+2. Rename, re-skin, mirror, or republish the Materials on any third-party skill hub, plugin marketplace, mirror repository, or public distribution channel;
+3. Resell, redistribute, or bundle the Materials into paid courses, paid communities, commercial software, SaaS products, or third-party AI offerings;
+4. Publicly distribute modified, translated, or derivative versions of the Materials;
+5. Use the Materials to train, fine-tune, or distill any public or commercial AI/ML models;
+6. Imply official endorsement, certification, or agency on behalf of Square Face Chan (方面陳).
+
+### 3. Strict Isolation of Private Systems & MCP
+This License applies solely to the Materials published in this public repository. It grants **no rights or access** to Square Face Chan (方面陳)'s private systems, internal `SFC-Brain`, restricted read-only MCP endpoints, unpublished guest profiles, client records, or financial information. Any team or partner MCP access requires separate revocable authorization.
+
+### 4. Disclaimer
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. NOTHING IN THIS REPOSITORY CONSTITUTES INVESTMENT, INSURANCE, LEGAL, TAX, OR IMMIGRATION ADVICE. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE MATERIALS.
+
+### 5. Licensing Inquiries & Provenance
+- Official licensing contact: `[TO BE FILLED BEFORE PUBLIC RELEASE]`
+- Each release includes `PROVENANCE.md` recording the version tag, Git commit SHA, and per-file SHA-256 hashes for authorship provenance.
